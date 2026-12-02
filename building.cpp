@@ -81,8 +81,7 @@ Resident &Building::getResident(int index)
 }
 const Resident &Building::getResident(int index) const
 {
-    const Resident &currResident = residentArray[index];
-    return currResident;
+    return residentArray[index];
 }
 int Building::getSize() const
 {
